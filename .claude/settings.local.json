@@ -2,7 +2,12 @@
   "permissions": {
     "allow": [
       "Bash(python3:*)",
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(find:*)",
+      "Bash(jupyter execute:*)",
+      "Bash(pip install:*)",
+      "Bash(ls:*)",
+      "Bash(jupyter nbconvert:*)"
     ]
   }
 }
